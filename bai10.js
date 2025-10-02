@@ -10,7 +10,7 @@ switch (unit) {
         }
         break;
     case "F":
-        if (value < -459.67) {
+        if (value < -460) {
             result = "Nhiệt độ không hợp lệ (dưới -459.67°F là không tồn tại).";
         } else {
         result = (value - 32) * 5/9 + " °C";
